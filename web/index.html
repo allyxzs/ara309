@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101719"><meta name="description" content="ARA 309 TrendLab — análise e previsão de séries temporais com Go.">
+  <title>ARA 309 — TrendLab</title><link rel="icon" href="/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar"><a class="brand" href="/"><img src="/logo.svg" alt="ARA 309"><span><b>ARA 309</b><small>TRENDLAB</small></span></a><div class="status"><i></i> Motor matemático ativo</div></header>
+    <main>
+      <section class="hero"><div><span class="eyebrow">LABORATÓRIO DE SÉRIES TEMPORAIS</span><h1>Encontre o ritmo<br>dos seus <em>dados.</em></h1><p>Explore tendências, médias móveis e previsões com regressão linear — direto no navegador.</p></div><div class="hero-mark">∿<span>Go · Math</span></div></section>
+      <section class="workspace">
+        <aside class="panel input-panel"><div class="panel-head"><div><span class="step">01 / ENTRADA</span><h2>Sua série</h2></div><button id="example" class="ghost">Carregar exemplo ↗</button></div>
+          <label for="series">Valores em ordem, separados por vírgula</label><textarea id="series" rows="5" placeholder="Ex.: 18, 21, 19, 25, 28, 26, 32, 35">18, 21, 19, 25, 28, 26, 32, 35</textarea>
+          <div class="controls"><label>Previsões<input id="periods" type="number" min="0" max="24" value="3"></label><label>Janela móvel<input id="window" type="number" min="1" max="5000" value="3"></label></div>
+          <button id="analyze" class="primary"><span>Analisar série</span><b>→</b></button><p class="hint">Dados processados localmente pela API Go.</p>
+        </aside>
+        <section class="panel chart-panel"><div class="panel-head"><div><span class="step">02 / VISUALIZAÇÃO</span><h2>Trajetória e previsão</h2></div><span class="legend"><i></i> observado <i class="pred"></i> previsão</span></div><div id="chart" class="chart"><div class="empty"><b>∿</b><span>Os padrões aparecem aqui<br>após a análise.</span></div></div><div class="chart-foot"><span id="trend">Aguardando série</span><span id="equation">—</span></div></section>
+      </section>
+      <section class="metrics"><article class="metric"><span>TENDÊNCIA / PERÍODO</span><strong id="slope">—</strong><small>inclinação da regressão</small></article><article class="metric"><span>AJUSTE DO MODELO · R²</span><strong id="r2">—</strong><small>proporção explicada</small></article><article class="metric"><span>MÉDIA OBSERVADA</span><strong id="mean">—</strong><small id="npoints">sem observações</small></article><article class="metric"><span>ERRO RESIDUAL</span><strong id="error">—</strong><small>desvio padrão dos resíduos</small></article></section>
+      <section class="callout"><span>∴</span><p><b>Uma estimativa, não uma certeza.</b> A projeção prolonga a tendência linear observada. Use contexto e conhecimento do domínio ao interpretar o resultado.</p></section>
+    </main>
+    <footer><span>ARA 309 <b>·</b> TRENDLAB</span><span>Matemática clara. Decisões melhores.</span><a href="https://github.com/allyxzs/ara309">GitHub ↗</a></footer>
+  </div><script src="/app.js"></script>
+</body></html>

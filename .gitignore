@@ -1,0 +1,4 @@
+/trendlab
+/dist/
+.DS_Store
+*.csv.tmp
